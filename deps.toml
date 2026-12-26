@@ -3,4 +3,4 @@
 
 [wamp-cicd]
 url    = "https://github.com/wamp-proto/wamp-cicd.git"
-commit = "027f339995bd139f9550cb4e45a68b02c84bf786"
+commit = "ba5e1f186ce0e3222e6a07cbc0328ec094b4c2aa"
